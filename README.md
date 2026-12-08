@@ -3,6 +3,7 @@
 Real-time telemetry monitor for **Turing Smart Screen 3.5-inch Rev.A (`1a86:5722`)** over USB serial, displaying dual-host metrics (Linux NAS + remote OpenWrt/iStoreOS router) via a persistent `ssh -T` pipeline.
 
 ## Features
+<img width="4080" height="3064" alt="PXL_20261208_194631471 MACRO_FOCUS" src="https://github.com/user-attachments/assets/293e001f-0c96-4544-9ce5-b61d285cdcdc" />
 - **Partial Crop Refresh (`push_crop`)**: High-FPS (~6.5 Hz) network speed updates without full-frame flicker.
 - **Sliding Window & Physical Speed Clamping**: Eliminates sampling jitter and false traffic spikes using `/proc/uptime` timestamps and interface link-speed limits.
 - **180° Software Rotation**: Configured for upside-down USB port mounting (`rotate(270)` + coordinate mapping).
