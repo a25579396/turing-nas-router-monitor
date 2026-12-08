@@ -1,0 +1,13 @@
+[Unit]
+Description=Turing 3.5 Smart Screen NAS Temperature Monitor
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/turing-screen
+ExecStart=/opt/turing-screen/venv/bin/python /opt/turing-screen/nas_monitor.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
